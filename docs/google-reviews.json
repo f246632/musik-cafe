@@ -1,0 +1,85 @@
+{
+  "venue_name": "Musik Café",
+  "location": "Brașov, Romania",
+  "google_place_id": "ChIJIaXIXqRXqEcRBLDzZuIy13c",
+  "google_rating": "4.7/5",
+  "total_reviews": 793,
+  "data_source": "Google Maps aggregated via Wanderlog",
+  "extraction_date": "2025-10-25",
+  "reviews": [
+    {
+      "author": "David Langham",
+      "rating": 5,
+      "text": "A really good selection of International and Romanian beers. Great decor, friendly staff.",
+      "date": "April 2025",
+      "language": "en"
+    },
+    {
+      "author": "Mark Bogers",
+      "rating": 5,
+      "text": "Great super friendly staff and quirky decor...Super beer selection...Highly recommended",
+      "date": "October 2025",
+      "language": "en"
+    },
+    {
+      "author": "Hosu Alexandru",
+      "rating": 5,
+      "text": "Very nice atmospheric place with Romanian commie relics...strong drinks, good prices.",
+      "date": "May 2025",
+      "language": "en"
+    },
+    {
+      "author": "Ismail Abbas",
+      "rating": 5,
+      "text": "Excellent Superb Shisha...Drinks are great too !! Fast service!",
+      "date": "September 2024",
+      "language": "en"
+    },
+    {
+      "author": "Povilas Kazlauskas",
+      "rating": 4,
+      "text": "Really nice place...Drinks reasonable priced good cozy atmosphere.",
+      "date": "July 2025",
+      "language": "en"
+    },
+    {
+      "author": "ATv Vf",
+      "rating": 5,
+      "text": "Cool place, cool music...Fantastic beers.",
+      "date": "August 2025",
+      "language": "en"
+    },
+    {
+      "author": "Alexandra A",
+      "rating": 5,
+      "text": "Super cool and quirky place, great selection of local bottled beers.",
+      "date": "December 2024",
+      "language": "en"
+    },
+    {
+      "author": "R C (Peter)",
+      "rating": 2,
+      "text": "Notes the venue was empty and doesn't allow pets despite prior claims.",
+      "date": "October 2025",
+      "language": "en"
+    }
+  ],
+  "review_themes": {
+    "positive": [
+      "Unique quirky decor with communist-era memorabilia",
+      "Excellent beer selection (International and Romanian)",
+      "Friendly and knowledgeable staff",
+      "Great atmosphere and music selection",
+      "Good prices and strong drinks",
+      "Fast service"
+    ],
+    "negative": [
+      "Pet policy restrictions",
+      "Occasionally empty venue"
+    ]
+  },
+  "additional_ratings": {
+    "restaurant_guru": "4.6/5 (1,082 reviews)",
+    "facebook": "86% recommend (287 reviews)"
+  }
+}
